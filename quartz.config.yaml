@@ -4,3 +4,44 @@ configuration:
   baseUrl: fatihg2026.github.io/gift-guides
   analytics: null
   locale: en-US
+  enablePopovers: false
+  theme:
+    typography:
+      title: Playfair Display
+      header: Playfair Display
+      body: Nunito
+      code: IBM Plex Mono
+    colors:
+      lightMode:
+        light: "#fbf7f2"
+        lightgray: "#eadfd3"
+        gray: "#b09a88"
+        darkgray: "#4a3f38"
+        dark: "#2e2420"
+        secondary: "#b5543a"
+        tertiary: "#2f6b52"
+        highlight: rgba(181, 84, 58, 0.08)
+        textHighlight: "#f6d58e88"
+      darkMode:
+        light: "#1d1917"
+        lightgray: "#3a322d"
+        gray: "#8c7b6f"
+        darkgray: "#e6ddd5"
+        dark: "#f5efe9"
+        secondary: "#e08b6c"
+        tertiary: "#7fbf9f"
+        highlight: rgba(224, 139, 108, 0.12)
+        textHighlight: "#b3aa0288"
+  links:
+    openLinksInNewTab: true
+    externalLinkIcon: false
+    lazyLoad: true
+plugins:
+  - source: "@quartz-community/graph"
+    enabled: false
+  - source: "@quartz-community/backlinks"
+    enabled: false
+  - source: "@quartz-community/explorer"
+    enabled: false
+  - source: "@quartz-community/reader-mode"
+    enabled: false
