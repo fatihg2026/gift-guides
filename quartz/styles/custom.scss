@@ -501,3 +501,213 @@ body:not([data-slug="index"]) article {
     border-radius: 16px;
   }
 }
+
+// =========================================================
+// DARK LUXE THEME (overrides everything above)
+// =========================================================
+$surface: #211a17;
+$surface-2: #2a211d;
+$border: rgba(217, 178, 111, 0.18);
+$gold: #d9b26f;
+$accent: #e3895c;
+
+html,
+body {
+  background-color: #14100e !important;
+  color: #e8ded4;
+}
+
+body {
+  background-image:
+    radial-gradient(circle at 6% 2%, rgba(227, 137, 92, 0.32) 0, rgba(227, 137, 92, 0) 36%),
+    radial-gradient(circle at 94% 16%, rgba(47, 120, 92, 0.38) 0, rgba(47, 120, 92, 0) 34%),
+    radial-gradient(circle at 16% 72%, rgba(217, 178, 111, 0.2) 0, rgba(217, 178, 111, 0) 32%),
+    radial-gradient(circle at 88% 90%, rgba(150, 60, 80, 0.3) 0, rgba(150, 60, 80, 0) 32%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28'%3E%3Ccircle cx='2' cy='2' r='1.2' fill='%23d9b26f' fill-opacity='0.16'/%3E%3C/svg%3E") !important;
+  background-attachment: fixed !important;
+}
+
+// Top bar
+.page-header > header {
+  background: rgba(20, 16, 14, 0.78) !important;
+  border-bottom: 1px solid $border !important;
+}
+
+.page-header > header .page-title,
+.page-header > header .page-title a {
+  color: #fff5ea !important;
+}
+
+.page-header > header .page-title a::after {
+  content: " ✦";
+  color: $gold;
+  font-size: 1.1rem;
+}
+
+// Search box
+.search > .search-button,
+.search .search-button {
+  background: $surface !important;
+  border: 1px solid $border !important;
+  color: #e8ded4 !important;
+}
+
+// Headings and text
+article h1,
+article h2,
+article h3,
+.article-title {
+  color: #fff5ea !important;
+}
+
+article p,
+article li,
+article td {
+  color: #e1d6cb;
+}
+
+a.internal,
+article a {
+  color: $accent;
+}
+
+// Hero
+.hero {
+  background:
+    radial-gradient(circle at 15% 20%, rgba(227, 137, 92, 0.22), transparent 55%),
+    radial-gradient(circle at 90% 90%, rgba(47, 120, 92, 0.3), transparent 55%),
+    linear-gradient(135deg, #261d19 0%, #1c1613 60%, #18201c 100%) !important;
+  border: 1px solid $border;
+  box-shadow: 0 30px 80px rgba(0, 0, 0, 0.45) !important;
+}
+
+.hero .hero-eyebrow {
+  color: $gold !important;
+}
+
+.hero h1.hero-title {
+  color: #fff5ea !important;
+}
+
+.hero .hero-sub {
+  color: #d8ccc0 !important;
+}
+
+.hero-ctas a.btn-primary {
+  background: $accent !important;
+  border-color: $accent !important;
+  box-shadow: 0 10px 26px rgba(227, 137, 92, 0.35) !important;
+}
+
+.hero-ctas a.btn-ghost {
+  color: $gold !important;
+  border-color: $gold !important;
+}
+
+.hero-collage img {
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.55) !important;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+// Trust strip, chips, cards
+.trust-strip div {
+  background: rgba(33, 26, 23, 0.85) !important;
+  border: 1px solid $border !important;
+  color: #f3e9df !important;
+}
+
+.chips a {
+  background: rgba(33, 26, 23, 0.85) !important;
+  border: 1px solid $border !important;
+  color: #f3e9df !important;
+}
+
+.chips a:hover {
+  background: $accent !important;
+  border-color: $accent !important;
+  color: #fff !important;
+}
+
+.guide-cards a.guide-card {
+  background: $surface !important;
+  border: 1px solid $border;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4) !important;
+}
+
+.guide-cards a.guide-card:hover {
+  border-color: rgba(217, 178, 111, 0.5);
+  box-shadow: 0 20px 44px rgba(0, 0, 0, 0.55) !important;
+}
+
+.guide-cards a.guide-card span {
+  color: #fff5ea !important;
+}
+
+// Guide pages: dark sheet
+body:not([data-slug="index"]) article {
+  background: rgba(33, 26, 23, 0.82) !important;
+  border: 1px solid $border;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45) !important;
+}
+
+article h2 {
+  border-top-color: $border !important;
+}
+
+article img {
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.5) !important;
+}
+
+// Etsy buttons
+article a.external[href*="etsy.com/listing"] {
+  background: $accent !important;
+  box-shadow: 0 8px 22px rgba(227, 137, 92, 0.35) !important;
+}
+
+article a.external[href*="etsy.com/listing"]:hover {
+  background: $gold !important;
+  color: #14100e !important;
+}
+
+article a.external[href*="etsy.com/shop"] {
+  color: $gold !important;
+  border-bottom-color: $gold !important;
+}
+
+// Tables
+article table {
+  box-shadow: none !important;
+  border: 1px solid $border;
+}
+
+article th {
+  background: $surface-2 !important;
+  color: $gold !important;
+}
+
+article tr:nth-child(even) td {
+  background: rgba(255, 255, 255, 0.03) !important;
+}
+
+// Breadcrumbs, meta, footer
+.breadcrumb-container a,
+.breadcrumb-element p {
+  color: $gold !important;
+}
+
+.content-meta {
+  color: #9a887b !important;
+}
+
+footer {
+  border-top: 1px solid $border !important;
+  color: #9a887b;
+}
+
+footer a {
+  color: $gold !important;
+}
+
+hr {
+  border-color: $border !important;
+}
