@@ -750,3 +750,34 @@ body[data-slug="all-products"] article {
     grid-template-columns: repeat(2, 1fr) !important;
   }
 }
+
+// Product cards that link to Etsy must not get the pill-button style
+article .guide-cards a.guide-card.external,
+article .guide-cards a.guide-card[href*="etsy.com/listing"] {
+  display: flex !important;
+  flex-direction: column;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-radius: 16px !important;
+  background: $surface !important;
+  color: #fff5ea !important;
+  border: 1px solid $border !important;
+  box-shadow: 0 14px 34px rgba(0, 0, 0, 0.4) !important;
+  font-weight: normal;
+  transform: none;
+}
+
+article .guide-cards a.guide-card[href*="etsy.com/listing"]:hover {
+  background: $surface !important;
+  color: #fff5ea !important;
+  border-color: rgba(217, 178, 111, 0.55) !important;
+  transform: translateY(-4px);
+}
+
+article .guide-cards a.guide-card[href*="etsy.com/listing"] span {
+  color: #fff5ea !important;
+}
+
+article .guide-cards a.guide-card[href*="etsy.com/listing"]:hover span {
+  color: $gold !important;
+}
