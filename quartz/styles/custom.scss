@@ -781,3 +781,48 @@ article .guide-cards a.guide-card[href*="etsy.com/listing"] span {
 article .guide-cards a.guide-card[href*="etsy.com/listing"]:hover span {
   color: $gold !important;
 }
+
+// =========================================================
+// LOGO
+// =========================================================
+.page-header > header .page-title a {
+  display: block;
+  width: 104px;
+  height: 76px;
+  background: url("static/logo.png") no-repeat left center / contain;
+  font-size: 0 !important;
+  color: transparent !important;
+  overflow: hidden;
+}
+
+.page-header > header .page-title a::after {
+  content: none !important;
+}
+
+.page-header > header {
+  padding: 0.7rem 0 !important;
+}
+
+article .hero img.hero-logo {
+  display: block;
+  width: 210px;
+  max-width: 60%;
+  height: auto;
+  margin: 0 0 1.4rem !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  border: none !important;
+  transform: none !important;
+}
+
+article .hero img.hero-logo:hover {
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+@media (max-width: 560px) {
+  .page-header > header .page-title a {
+    width: 80px;
+    height: 58px;
+  }
+}
