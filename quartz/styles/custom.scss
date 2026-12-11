@@ -711,3 +711,15 @@ footer a {
 hr {
   border-color: $border !important;
 }
+
+// Hero primary button: keep white text (overrides the shop-link rule)
+article .hero-ctas a.btn.btn-primary,
+article .hero-ctas a.btn.btn-primary.external {
+  color: #fff !important;
+  border-bottom: 2px solid $accent !important;
+}
+
+article .hero-ctas a.btn.btn-ghost,
+article .hero-ctas a.btn.btn-ghost.internal {
+  border-bottom: 2px solid $gold !important;
+}
