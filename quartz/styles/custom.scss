@@ -193,7 +193,15 @@ body {
 }
 
 // Top navigation bar
+.page[data-frame="full-width"] .page-header {
+  margin-top: 0 !important;
+}
+
 .page-header > header {
+  display: flex !important;
+  flex-direction: row;
+  align-items: center;
+  gap: 1.5rem;
   margin: 0 0 1.5rem;
   padding: 1.1rem 0;
   border-bottom: 1px solid var(--lightgray);
@@ -208,9 +216,16 @@ body {
   text-decoration: none;
 }
 
+.page-header > header .page-title {
+  flex: 1 1 auto;
+  width: auto;
+}
+
+.page-header > header > .flex-component,
 .page-header > header .search {
-  max-width: 320px;
   flex: 0 1 320px;
+  max-width: 320px;
+  width: auto;
 }
 
 // Readable article column on guide pages
@@ -411,6 +426,7 @@ body[data-slug="index"] .guide-cards {
   body[data-slug="index"] .guide-cards {
     grid-template-columns: repeat(2, 1fr);
   }
+  .page-header > header > .flex-component,
   .page-header > header .search {
     flex: 0 1 180px;
   }

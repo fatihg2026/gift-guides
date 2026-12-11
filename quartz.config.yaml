@@ -51,6 +51,8 @@ plugins:
     enabled: false
   - source: "@quartz-community/spacer"
     enabled: false
+  - source: "@quartz-community/note-properties"
+    enabled: false
   - source: "@quartz-community/page-title"
     enabled: true
     layout:
