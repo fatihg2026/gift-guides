@@ -174,3 +174,253 @@ article tr:nth-child(even) td {
     grid-template-columns: 1fr;
   }
 }
+
+// =========================================================
+// PRO LAYOUT: top nav bar, centered content, hero banner
+// =========================================================
+
+body {
+  background: var(--light);
+}
+
+// Centered page container
+.page[data-frame="full-width"] main.center.full-width {
+  max-width: 1160px;
+  min-width: 0;
+  margin: 0 auto;
+  padding: 0 28px;
+  box-sizing: border-box;
+}
+
+// Top navigation bar
+.page-header > header {
+  margin: 0 0 1.5rem;
+  padding: 1.1rem 0;
+  border-bottom: 1px solid var(--lightgray);
+  justify-content: space-between;
+}
+
+.page-header > header .page-title,
+.page-header > header .page-title a {
+  margin: 0;
+  font-size: 1.9rem;
+  color: var(--dark);
+  text-decoration: none;
+}
+
+.page-header > header .search {
+  max-width: 320px;
+  flex: 0 1 320px;
+}
+
+// Readable article column on guide pages
+body:not([data-slug="index"]) article,
+body:not([data-slug="index"]) .page-header .popover-hint {
+  max-width: 780px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+// Homepage: hide the default page title/meta and divider
+body[data-slug="index"] .article-title,
+body[data-slug="index"] .content-meta,
+body[data-slug="index"] main > hr {
+  display: none;
+}
+
+// Footer
+footer {
+  max-width: 1160px;
+  margin: 3rem auto 0;
+  padding: 2rem 28px 3rem;
+  border-top: 1px solid var(--lightgray);
+  text-align: center;
+  opacity: 1;
+}
+
+footer ul {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+}
+
+// ---------- Hero banner ----------
+.hero {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: 40px;
+  align-items: center;
+  padding: 48px 44px;
+  margin: 0.5rem 0 1.5rem;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #f6e7da 0%, #f9efe6 45%, #e9f0ea 100%);
+  box-shadow: 0 20px 50px rgba(46, 36, 32, 0.08);
+}
+
+.hero .hero-eyebrow {
+  margin: 0 0 0.6rem;
+  font-size: 0.85rem !important;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--secondary);
+}
+
+.hero h1.hero-title {
+  margin: 0 0 1rem;
+  font-size: 3rem;
+  line-height: 1.08;
+  color: var(--dark);
+}
+
+.hero .hero-sub {
+  margin: 0 0 1.6rem;
+  font-size: 1.15rem !important;
+  line-height: 1.6;
+  color: var(--darkgray);
+}
+
+.hero-ctas {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-ctas a.btn {
+  display: inline-block;
+  padding: 0.9rem 1.6rem;
+  border-radius: 999px;
+  font-weight: 800;
+  text-decoration: none !important;
+  border: 2px solid var(--secondary) !important;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.hero-ctas a.btn-primary {
+  background: var(--secondary) !important;
+  color: #fff !important;
+  box-shadow: 0 8px 20px rgba(181, 84, 58, 0.3);
+}
+
+.hero-ctas a.btn-ghost {
+  background: transparent !important;
+  color: var(--secondary) !important;
+}
+
+.hero-ctas a.btn:hover {
+  transform: translateY(-2px);
+}
+
+.hero-collage {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.hero-collage img {
+  margin: 0 !important;
+  max-width: none !important;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 18px !important;
+  box-shadow: 0 12px 28px rgba(46, 36, 32, 0.16) !important;
+}
+
+.hero-collage img:nth-child(2),
+.hero-collage img:nth-child(4) {
+  transform: translateY(22px);
+}
+
+// ---------- Trust strip ----------
+.trust-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin: 2.6rem 0 0.5rem;
+}
+
+.trust-strip div {
+  padding: 1rem;
+  border-radius: 14px;
+  background: #fff;
+  border: 1px solid var(--lightgray);
+  text-align: center;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--dark);
+}
+
+.trust-strip div b {
+  display: block;
+  font-size: 1.4rem;
+  margin-bottom: 0.25rem;
+}
+
+// ---------- Category chips ----------
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0.5rem 0 1rem;
+}
+
+.chips a {
+  padding: 0.55rem 1.1rem;
+  border-radius: 999px;
+  background: #fff;
+  border: 1px solid var(--lightgray);
+  color: var(--dark) !important;
+  font-weight: 700;
+  text-decoration: none !important;
+  transition: all 0.2s ease;
+}
+
+.chips a:hover {
+  background: var(--secondary);
+  border-color: var(--secondary);
+  color: #fff !important;
+}
+
+// Homepage section headings
+body[data-slug="index"] article h2 {
+  border-top: none;
+  padding-top: 0;
+  margin-top: 2.6rem;
+  font-size: 1.9rem;
+}
+
+// Three-column guide grid on the homepage
+body[data-slug="index"] .guide-cards {
+  grid-template-columns: repeat(3, 1fr);
+}
+
+// ---------- Mobile ----------
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding: 32px 24px;
+  }
+  .hero h1.hero-title {
+    font-size: 2.2rem;
+  }
+  .trust-strip {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  body[data-slug="index"] .guide-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .page-header > header .search {
+    flex: 0 1 180px;
+  }
+}
+
+@media (max-width: 560px) {
+  .page[data-frame="full-width"] main.center.full-width {
+    padding: 0 16px;
+  }
+  body[data-slug="index"] .guide-cards {
+    grid-template-columns: 1fr;
+  }
+}
