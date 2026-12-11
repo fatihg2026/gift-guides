@@ -1,0 +1,6 @@
+extends: default
+configuration:
+  pageTitle: Such & So Gift Guides
+  baseUrl: fatihg2026.github.io/gift-guides
+  analytics: null
+  locale: en-US
