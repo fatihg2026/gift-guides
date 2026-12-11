@@ -723,3 +723,30 @@ article .hero-ctas a.btn.btn-ghost,
 article .hero-ctas a.btn.btn-ghost.internal {
   border-bottom: 2px solid $gold !important;
 }
+
+// All-products page: 4-column product grid
+.guide-cards.product-grid {
+  grid-template-columns: repeat(4, 1fr) !important;
+  gap: 16px;
+}
+
+.guide-cards.product-grid a.guide-card img {
+  aspect-ratio: 1 / 1;
+}
+
+.guide-cards.product-grid a.guide-card span {
+  font-family: var(--bodyFont);
+  font-size: 0.92rem;
+  font-weight: 700;
+  padding: 0.7rem 0.8rem 0.9rem;
+}
+
+body[data-slug="all-products"] article {
+  max-width: 1100px !important;
+}
+
+@media (max-width: 900px) {
+  .guide-cards.product-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+  }
+}
