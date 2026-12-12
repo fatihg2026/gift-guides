@@ -1,59 +1,25 @@
-name: Sync Etsy and deploy site
+name: Deploy redirect to the new Such & So site
 
 on:
   push:
     branches: [main]
-  schedule:
-    - cron: "17 3 * * *"   # every day at 03:17 UTC
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
-concurrency:
-  group: pages
-  cancel-in-progress: false
-
 jobs:
-  sync:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-      - name: Add new Etsy listings to the site
-        env:
-          ETSY_API_KEY: ${{ secrets.ETSY_API_KEY }}
-          ETSY_SHOP_NAME: SuchAndSo
-        run: python3 scripts/sync_etsy.py
-      - name: Save changes
-        run: |
-          if [ -n "$(git status --porcelain)" ]; then
-            git config user.name "etsy-sync-bot"
-            git config user.email "etsy-sync-bot@users.noreply.github.com"
-            git add -A
-            git commit -m "Sync new Etsy listings"
-            git push
-          else
-            echo "No changes"
-          fi
-
-  build:
-    needs: sync
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v7
-        with:
-          ref: main
-          fetch-depth: 0
-      - uses: quartz-community/action@v1
-
   deploy:
-    needs: build
+    runs-on: ubuntu-latest
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}
-    runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v7
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: site
       - id: deployment
         uses: actions/deploy-pages@v5
