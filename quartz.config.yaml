@@ -1,7 +1,7 @@
 extends: default
 configuration:
   pageTitle: Such & So
-  baseUrl: fatihg2026.github.io/gift-guides
+  baseUrl: suchandsoshop.github.io
   analytics: null
   locale: en-US
   enablePopovers: false
@@ -68,8 +68,8 @@ plugins:
     options:
       links:
         Shop on Etsy: https://www.etsy.com/shop/SuchAndSo
-        Digital Downloads: https://fatihg2026.github.io/gift-guides/digital-downloads
-        All Gift Guides: https://fatihg2026.github.io/gift-guides/
+        Digital Downloads: https://suchandsoshop.github.io/digital-downloads
+        All Gift Guides: https://suchandsoshop.github.io/
     layout:
       position: footer
       priority: 50
